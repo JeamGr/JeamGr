@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">JeamGr | Systems Engineering</title><desc id="desc">Terminal inspired banner for a systems engineering student, focused on software, data and artificial intelligence.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#111b31"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#334155" stroke-opacity=".22"/></pattern>
+    <linearGradient id="edge"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#bg)" stroke="#34445a"/>
+  <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#grid)"/>
+  <path d="M2 36H958" stroke="#334155"/>
+  <circle cx="22" cy="18" r="4.5" fill="#f87171"/><circle cx="38" cy="18" r="4.5" fill="#fbbf24"/><circle cx="54" cy="18" r="4.5" fill="#34d399"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="480" y="22" text-anchor="middle" font-size="12" fill="#94a3b8">jeamgr / developer-profile</text>
+    <text x="32" y="66" font-size="15" fill="#38bdf8">$ whoami</text>
+    <text x="32" y="120" font-size="49" font-weight="700" fill="#f1f5f9">JeamGr</text>
+    <text x="34" y="151" font-size="19" fill="#a5b4fc">Systems Engineering Student</text>
+    <text x="34" y="180" font-size="13" fill="#cbd5e1">SOFTWARE  /  DATA  /  AI  /  AUTOMATION</text>
+    <text x="34" y="209" font-size="12" fill="#94a3b8">Lima, Peru  ·  Building practical solutions</text>
+    <rect x="572" y="61" width="355" height="142" rx="9" fill="#0b1220" stroke="#334155"/>
+    <text x="590" y="84" font-size="12" fill="#64748b">profile.config.json</text>
+    <text x="590" y="108" font-size="14" fill="#cbd5e1">{</text>
+    <text x="603" y="130" font-size="13" fill="#7dd3fc">"focus": <tspan fill="#a7f3d0">"build &amp; learn",</tspan></text>
+    <text x="603" y="151" font-size="13" fill="#7dd3fc">"stack": <tspan fill="#a7f3d0">"web, data, AI",</tspan></text>
+    <text x="603" y="172" font-size="13" fill="#7dd3fc">"status": <tspan fill="#a7f3d0">"open to work"</tspan></text>
+    <text x="590" y="191" font-size="14" fill="#cbd5e1">}</text>
+  </g>
+  <rect x="18" y="226" width="924" height="2" rx="1" fill="url(#edge)"/>
+</svg>
